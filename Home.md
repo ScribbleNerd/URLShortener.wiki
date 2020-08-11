@@ -10,4 +10,5 @@ The current front end uses bootstrap.
 
 ## Pages
 [Deploying](https://github.com/ScribbleNerd/UrlShortener/wiki/Deploying)
+
 [SSL](https://github.com/ScribbleNerd/URLShortener/wiki/SSL)
